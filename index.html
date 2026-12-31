@@ -35,7 +35,7 @@ button.alt{background:none;color:#7a2430;border:1px solid #a92c39;margin-top:10p
 #year{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:min(30vw,240px);color:#fbe3a6;text-shadow:0 0 30px #f5b84a;z-index:2;pointer-events:none}
 #letter{font:34px/1.35 'Reenie Beanie',cursive;animation:rise 1.2s both}
 #letter h2{font-weight:400;font-size:52px}#body{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0}
-#sign{text-align:right;font-size:46px}#ps{font-size:23px;color:#8d3b3b;margin-top:10px}
+#sign{text-align:right;font-size:46px}\n#memory{margin:22px auto 8px;max-width:390px;text-align:center;color:#5a3430}\n#memory img{display:block;width:min(100%,310px);height:auto;margin:0 auto 14px;border:7px solid #fffaf0;box-shadow:0 5px 16px #5a382733;transform:rotate(-1.5deg)}\n#memory p{font-size:30px;line-height:1.25;margin:12px 0 20px}\n@media(max-width:520px){#letter{font-size:29px}#memory p{font-size:27px}}#ps{font-size:23px;color:#8d3b3b;margin-top:10px}
 @keyframes rise{from{opacity:0;transform:translateY(50px)}}
 canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -75,7 +75,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
 </section>
 
 <article id="letter" class="paper" hidden>
- <h2 id="hi"></h2><div id="body"></div><div id="sign"></div><div id="ps"></div>
+ <h2 id="hi"></h2><div id="body"></div><section id="memory" aria-label="A childhood memory"><img src="./childhood-photo.png.png" alt="A childhood photo of two children hugging"><p>You made sure the little kid in me, who once needed love, is now the happiest. And I’ll spend the rest of my life trying to make your inner child feel just as loved.<br><br>We belong to each other in this lifetime and every lifetime beyond it.<br><br>I love you, honey. ❤️</p></section><div id="sign"></div><div id="ps"></div>
 </article>
 </main>
 <div id="year" hidden></div>
